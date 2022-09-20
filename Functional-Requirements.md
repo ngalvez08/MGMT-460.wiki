@@ -7,7 +7,3 @@ Functional Requirements
 * Users should be able to retrieve projects
 * Users should be able to update projects
 * Users should be able to delete projects
-* Users should be able to edit goals
-* Users should be able to edit deadlines
-* Users should be able to edit budgets
-* Users should be able to edit risks
